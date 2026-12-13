@@ -1,0 +1,27 @@
+Data for: Coupling Cropland Dynamics and Food Provision in the
+Huangshui River Basin, Qinghai-Tibet Plateau
+
+Copyright (c) 2026 Xiao Miao, Tao Gao, Yixi Chen, Jiagong Wu, Hao Zheng,
+Jingliang Sun and Jia Chen.
+
+This data package is licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+
+You are free to share (copy and redistribute the material in any medium or
+format) and to adapt (remix, transform, and build upon the material) for any
+purpose, even commercially, provided that you give appropriate credit, provide
+a link to the license, and indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Suggested attribution:
+Miao, X., Gao, T., Chen, Y., Wu, J., Zheng, H., Sun, J. & Chen, J. (2026).
+Data for: Coupling Cropland Dynamics and Food Provision in the Huangshui River
+Basin, Qinghai-Tibet Plateau. GitHub / Zenodo.
+https://doi.org/[DOI]
+
+The data are derived from publicly available third-party layers (Resource and
+Environment Science and Data Center; Geospatial Data Cloud; OpenStreetMap) and
+from published statistical yearbooks. Users are responsible for complying with
+the terms of those original sources. County boundaries are shown for the
+purpose of spatial reference and do not imply any statement on jurisdiction.
