@@ -1,0 +1,7 @@
+﻿Layer,Value,Class,Color_HEX,Count_pixels,Area_ha,Area_km2,Percent,Definition
+LandUse_2025.tif,1,Cropland,#E6B03C,4214381,379294.3,3792.943,13.06,1 = Cropland
+LandUse_2025.tif,2,Forest,#41AB5D,6394348,575491.3,5754.913,19.82,2 = Forest
+LandUse_2025.tif,3,Grassland,#A1D99B,16442400,1479816.0,14798.16,50.97,3 = Grassland
+LandUse_2025.tif,4,Water,#3182BD,539550,48559.5,485.595,1.67,4 = Water
+LandUse_2025.tif,5,Built-up,#DE2D26,690290,62126.1,621.261,2.14,5 = Built-up
+LandUse_2025.tif,6,Unused land,#BDBDBD,3977177,357945.9,3579.459,12.33,6 = Unused land

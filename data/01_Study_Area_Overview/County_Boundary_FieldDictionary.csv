@@ -1,0 +1,16 @@
+﻿Field,Description,Unit
+cid,"County code (1-19), links to County_ID.tif",-
+name,County name in Chinese,-
+name_en,County name in English,-
+a2015,Cropland area in 2015,10^4 mu
+a2020,Cropland area in 2020,10^4 mu
+a2025,Cropland area in 2025,10^4 mu
+aND,Cropland area in 2035 natural development,10^4 mu
+aCP,Cropland area in 2035 cropland protection priority,10^4 mu
+aUD,Cropland area in 2035 urban development priority,10^4 mu
+y2015,Grain output in 2015,10^4 t
+y2020,Grain output in 2020,10^4 t
+y2025,Grain output in 2025,10^4 t
+yND,Grain output in 2035 natural development,10^4 t
+yCP,Grain output in 2035 cropland protection priority,10^4 t
+yUD,Grain output in 2035 urban development priority,10^4 t

@@ -1,0 +1,3 @@
+﻿Layer,Value,Class,Color_HEX,Count_pixels,Area_ha,Area_km2,Percent,Definition
+StudyArea_Mask.tif,0,Outside study area,#FFFFFF,90583454,8152510.9,81525.109,73.74,0 = Outside study area
+StudyArea_Mask.tif,1,Inside study area,#BFBFBF,32258146,2903233.1,29032.331,26.26,1 = Inside study area
