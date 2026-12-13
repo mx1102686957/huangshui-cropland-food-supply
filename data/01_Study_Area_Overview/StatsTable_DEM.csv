@@ -1,0 +1,2 @@
+Layer,Description,Unit,Min,Max,Mean,Std,Valid_pixels,Area_ha,Area_km2,Color_ramp,Display_range
+DEM_30m.tif,Digital elevation model,m,1657.0,4945.0,3269.842,595.279,32258146,2903233.1,29032.3,Greys (1657-4945),1657 to 4945
