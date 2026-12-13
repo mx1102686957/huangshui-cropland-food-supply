@@ -1,0 +1,4 @@
+Scenario,Cropland_area_ratio,Quality_index_ratio,Management_factor_M,Area_effect,Quality_effect,Management_effect,Total_change_rate,Total_output_t,Productivity_equivalent_t
+2035 ND,0.9885,0.9985,1.1605,-0.0115,-0.0015,0.1605,0.1455,2253967.0,1942169.5
+2035 CP,1.0,1.0,1.219,0.0,0.0,0.219,0.219,2398377.1,1967504.6
+2035 UD,0.9912,0.9989,1.1267,-0.0088,-0.0011,0.1267,0.1155,2194924.9,1948114.8
