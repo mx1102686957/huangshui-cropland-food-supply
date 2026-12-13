@@ -1,0 +1,16 @@
+﻿Layer,Class_index,Value_range,Class,Count_pixels,Area_ha,Percent
+GrainSupply_Pmethod_2025.tif,1,0.0 - 1.5,Very low (<1.5),9297,836.7,0.22
+GrainSupply_Pmethod_2025.tif,2,1.5 - 3.0,Low (1.5-3.0),169416,15247.4,4.02
+GrainSupply_Pmethod_2025.tif,3,3.0 - 4.5,Moderate (3.0-4.5),1305968,117537.1,30.99
+GrainSupply_Pmethod_2025.tif,4,4.5 - 6.0,High (4.5-6.0),1463050,131674.5,34.72
+GrainSupply_Pmethod_2025.tif,5,6.0 - 100.0,Very high (>6.0),1266644,113998.0,30.06
+GrainSupply_NDVImethod_2025.tif,1,0.0 - 1.5,Very low (<1.5),0,0.0,0.0
+GrainSupply_NDVImethod_2025.tif,2,1.5 - 3.0,Low (1.5-3.0),21652,1948.7,0.51
+GrainSupply_NDVImethod_2025.tif,3,3.0 - 4.5,Moderate (3.0-4.5),1222662,110039.6,29.01
+GrainSupply_NDVImethod_2025.tif,4,4.5 - 6.0,High (4.5-6.0),2095923,188633.1,49.73
+GrainSupply_NDVImethod_2025.tif,5,6.0 - 100.0,Very high (>6.0),874138,78672.4,20.74
+GrainSupply_Difference_PminusNDVI.tif,1,0.0 - 1.5,Very low (<1.5),1699233,152931.0,40.32
+GrainSupply_Difference_PminusNDVI.tif,2,1.5 - 3.0,Low (1.5-3.0),540850,48676.5,12.83
+GrainSupply_Difference_PminusNDVI.tif,3,3.0 - 4.5,Moderate (3.0-4.5),70234,6321.1,1.67
+GrainSupply_Difference_PminusNDVI.tif,4,4.5 - 6.0,High (4.5-6.0),1702,153.2,0.04
+GrainSupply_Difference_PminusNDVI.tif,5,6.0 - 100.0,Very high (>6.0),0,0.0,0.0

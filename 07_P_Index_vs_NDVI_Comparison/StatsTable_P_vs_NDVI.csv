@@ -1,0 +1,6 @@
+﻿Layer,Description,Unit,Min,Max,Mean,Std,Valid_pixels,Area_ha,Area_km2,Color_ramp,Display_range
+P_Index.tif,Productivity index P (0-1),dimensionless,0.098,1.0,0.425,0.173,32258146,2903233.1,29032.3,YlGn (0-1),0 to 1
+GrainSupply_Pmethod_2025.tif,Grain supply by P method 2025,t/ha,0.803,8.687,5.187,1.362,4214375,379293.8,3792.9,YlOrBr (0-6),0 to 6
+GrainSupply_NDVImethod_2025.tif,Grain supply by NDVI method 2025,t/ha,1.657,10.846,5.187,1.126,4214375,379293.8,3792.9,YlOrBr (0-6),0 to 6
+GrainSupply_Difference_PminusNDVI.tif,Difference P method minus NDVI method,t/ha,-9.257,5.478,0.0,1.555,4214375,379293.8,3792.9,RdBu (-1.5-1.5),-1.5 to 1.5
+NDVI_Mean_2015_2024.tif,NDVI 10-year mean 2015-2024,dimensionless,-0.03,0.657,0.361,0.092,32258146,2903233.1,29032.3,RdYlGn (-0.03-0.66),-0.03 to 0.657
