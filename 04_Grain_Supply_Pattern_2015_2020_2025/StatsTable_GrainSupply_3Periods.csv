@@ -1,0 +1,4 @@
+﻿Layer,Description,Unit,Min,Max,Mean,Std,Valid_pixels,Area_ha,Area_km2,Color_ramp,Display_range
+GrainSupply_2015.tif,Grain supply 2015,t/ha,-86730.086,8.743,5.2,42.13,4242893,381860.4,3818.6,YlOrBr (0-6),0 to 6
+GrainSupply_2020.tif,Grain supply 2020,t/ha,-86829.07,8.74,5.193,42.176,4243263,381893.7,3818.9,YlOrBr (0-6),0 to 6
+GrainSupply_2025.tif,Grain supply 2025,t/ha,0.803,8.687,5.187,1.362,4214375,379293.8,3792.9,YlOrBr (0-6),0 to 6
