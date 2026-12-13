@@ -1,0 +1,4 @@
+﻿Layer,Value,Class,Color_HEX,Count_pixels,Area_ha,Area_km2,Percent,Definition
+Agricultural_Zone.tif,1,Valley zone,#91CF60,2760168,248415.1,2484.151,8.56,1 = Valley zone
+Agricultural_Zone.tif,2,Foothill zone,#FDAE61,5342630,480836.7,4808.367,16.56,2 = Foothill zone
+Agricultural_Zone.tif,3,Alpine zone,#8073AC,24155348,2173981.3,21739.813,74.88,3 = Alpine zone
