@@ -1,0 +1,4 @@
+﻿Layer,Description,Unit,Min,Max,Mean,Std,Valid_pixels,Area_ha,Area_km2,Color_ramp,Display_range
+GrainSupply_2035_ND.tif,Grain supply 2035 ND,t/ha,0.803,8.688,5.182,1.362,4165946,374935.1,3749.4,YlOrBr (0-6),0 to 6
+GrainSupply_2035_CP.tif,Grain supply 2035 CP,t/ha,0.803,8.687,5.187,1.362,4214375,379293.8,3792.9,YlOrBr (0-6),0 to 6
+GrainSupply_2035_UD.tif,Grain supply 2035 UD,t/ha,0.803,8.687,5.183,1.362,4177138,375942.4,3759.4,YlOrBr (0-6),0 to 6

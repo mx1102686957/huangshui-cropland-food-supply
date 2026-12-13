@@ -1,0 +1,16 @@
+﻿Layer,Class_index,Value_range,Class,Count_pixels,Area_ha,Percent
+GrainSupply_2035_ND.tif,1,0.0 - 1.5,Very low (<1.5),9284,835.6,0.22
+GrainSupply_2035_ND.tif,2,1.5 - 3.0,Low (1.5-3.0),168306,15147.5,4.04
+GrainSupply_2035_ND.tif,3,3.0 - 4.5,Moderate (3.0-4.5),1297735,116796.1,31.15
+GrainSupply_2035_ND.tif,4,4.5 - 6.0,High (4.5-6.0),1444698,130022.8,34.68
+GrainSupply_2035_ND.tif,5,6.0 - 100.0,Very high (>6.0),1245923,112133.1,29.91
+GrainSupply_2035_CP.tif,1,0.0 - 1.5,Very low (<1.5),9297,836.7,0.22
+GrainSupply_2035_CP.tif,2,1.5 - 3.0,Low (1.5-3.0),169416,15247.4,4.02
+GrainSupply_2035_CP.tif,3,3.0 - 4.5,Moderate (3.0-4.5),1305968,117537.1,30.99
+GrainSupply_2035_CP.tif,4,4.5 - 6.0,High (4.5-6.0),1463050,131674.5,34.72
+GrainSupply_2035_CP.tif,5,6.0 - 100.0,Very high (>6.0),1266644,113998.0,30.06
+GrainSupply_2035_UD.tif,1,0.0 - 1.5,Very low (<1.5),9291,836.2,0.22
+GrainSupply_2035_UD.tif,2,1.5 - 3.0,Low (1.5-3.0),168599,15173.9,4.04
+GrainSupply_2035_UD.tif,3,3.0 - 4.5,Moderate (3.0-4.5),1299583,116962.5,31.11
+GrainSupply_2035_UD.tif,4,4.5 - 6.0,High (4.5-6.0),1448684,130381.6,34.68
+GrainSupply_2035_UD.tif,5,6.0 - 100.0,Very high (>6.0),1250981,112588.3,29.95
